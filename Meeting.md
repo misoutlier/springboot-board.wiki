@@ -1,3 +1,16 @@
 2021-09-05
 - Subject: 게시판 만들기
 - Reference: https://kyuhyuk.kr/article/spring-boot/2020/07/19/Spring-Boot-JPA-MySQL-Board-Write-Post
+- Functional Requirement
+	- 전체 글 목록 조회
+	- 신규 글 작성
+	- 기존 글 삭제
+	- 기존 글 수정
+	- 글 상세화면 확인
+- Optional
+	- 상세화면 별 댓글 달기
+	- 신규 글 작성 시 비밀번호 등록 후 삭제/수정 요청 시 비밀번호 확인
+	- 글에 변경사항 발생 시 Noti 메일 발송 (삭제/수정/댓글)
+	- 로그인 기능 (관리자/사용자)
+- Schedule
+	- ~09-12: FR에 따른 화면 설계, 환경 Setup
