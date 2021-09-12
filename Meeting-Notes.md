@@ -1,3 +1,11 @@
+2021-09-12
+- 진행 사항
+	- 화면 설계 내용 공유
+- 이후 일정
+	- ~09-19: 전체 글 목록 조회 기능 구현 (DB 연동)
+	- Reference: https://congsong.tistory.com/12?category=749196
+
+
 2021-09-05
 - Subject: 게시판 만들기
 - Reference: https://kyuhyuk.kr/article/spring-boot/2020/07/19/Spring-Boot-JPA-MySQL-Board-Write-Post
